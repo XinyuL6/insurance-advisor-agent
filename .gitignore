@@ -1,0 +1,46 @@
+# ===== 密钥与本地配置（最高优先级，绝不能提交）=====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+credentials.json
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.iml
+
+# ===== Python =====
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 数据与第三方材料 =====
+# 保险条款/费率表 PDF 属第三方版权资料，且体积大，不入库
+data/
+*.pdf
+*.db
+*.sqlite3
+*.dump
+*.sql
+logs/
+*.log
+
+# ===== 学习用 notebook（含明文密钥与第三方研报，不入库）=====
+# 如果要保留，先清理 day03 里的明文 key 和所有 cell 输出
+notebooks/
+
+# ===== 系统与临时文件 =====
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*.tmp
